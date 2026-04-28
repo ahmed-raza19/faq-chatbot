@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "question": "What does Calder do?",
+    "keywords": ["what", "do", "mission", "purpose", "calder", "about"],
+    "answer": "Calder helps modern businesses work smarter and move faster by removing complexity from everyday work."
+  },
+  {
+    "id": 2,
+    "question": "How can I contact support?",
+    "keywords": ["contact", "support", "help", "reach", "email", "phone"],
+    "answer": "You can reach our support team at NASTP, Rawalpindi, or call us at +92 349 5904995."
+  },
+  {
+    "id": 3,
+    "question": "What are your working hours?",
+    "keywords": ["hours", "time", "working", "open", "schedule"],
+    "answer": "Our standard working hours are Monday to Friday, 9:00 AM to 6:00 PM PKT."
+  },
+  {
+    "id": 4,
+    "question": "Do you offer custom AI solutions?",
+    "keywords": ["custom", "ai", "solutions", "machine", "learning", "development"],
+    "answer": "Yes, we specialize in building custom AI and ML workflows to automate and streamline your business operations."
+  }
+]
